@@ -1,0 +1,8 @@
+requests
+psutil
+PyJWT
+protobuf
+cfonts
+pyTelegramBotAPI
+urllib3
+pycryptodome

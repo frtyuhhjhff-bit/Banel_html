@@ -1,0 +1,25 @@
+# المتطلبات الأساسية
+requests>=2.31.0
+psutil>=5.9.0
+PyJWT>=2.8.0
+protobuf>=4.25.0
+cfonts>=1.0.0
+pyTelegramBotAPI>=4.15.0
+urllib3>=2.0.0
+pycryptodome>=3.19.0
+
+# Flask والواجهة
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# إضافات
+python-telegram-bot>=20.0
+cryptography>=41.0.0
+python-dotenv>=1.0.0
+
+# للتشفير والدوال الإضافية
+pycryptodomex>=3.19.0
+base58>=2.1.0
+
+# للتحقق من الصلاحية
+python-dateutil>=2.8.2
